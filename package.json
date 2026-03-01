@@ -1,0 +1,15 @@
+{
+  "name": "pruebas-k6",
+  "version": "1.0.0",
+  "description": "Scripts de pruebas de rendimiento con k6 - Guía práctica (test-api.k6.io)",
+  "scripts": {
+    "actividad1": "k6 run actividad1.js",
+    "actividad2": "k6 run actividad2.js",
+    "actividad3": "k6 run actividad3.js",
+    "actividad4": "k6 run actividad4.js",
+    "actividad4:export": "k6 run --out json=resultados.json actividad4.js",
+    "actividad5": "k6 run actividad5.js"
+  },
+  "keywords": ["k6", "load-testing", "performance"],
+  "license": "MIT"
+}
